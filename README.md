@@ -1,86 +1,68 @@
 # IBCT Eventos
 
-[![PR Validation](https://github.com/Jhefferson15/IBCT-Eventos/actions/workflows/ci-pr-validation.yml/badge.svg)](https://github.com/Jhefferson15/IBCT-Eventos/actions/workflows/ci-pr-validation.yml)
-[![Develop Integrity Check](https://github.com/Jhefferson15/IBCT-Eventos/actions/workflows/ci-develop-push.yml/badge.svg)](https://github.com/Jhefferson15/IBCT-Eventos/actions/workflows/ci-develop-push.yml)
-[![Production Release](https://github.com/Jhefferson15/IBCT-Eventos/actions/workflows/sync-and-release.yml/badge.svg)](https://github.com/Jhefferson15/IBCT-Eventos/actions/workflows/sync-and-release.yml)
+![Flutter](https://img.shields.io/badge/Flutter-000000?style=flat-square&logo=flutter&logoColor=54C5F8)
+![Firebase](https://img.shields.io/badge/Firebase-000000?style=flat-square&logo=firebase&logoColor=FFCA28)
+![Android](https://img.shields.io/badge/Android-000000?style=flat-square&logo=android&logoColor=3DDC84)
 
-Aplicativo de gerenciamento de eventos desenvolvido para a Igreja Batista Central de Taguatinga (IBCT). O sistema oferece uma solução completa para controle de participantes, vendas em pontos de venda (PDV), check-in via QR Code e análise de dados.
+Aplicativo de gerenciamento de eventos da Igreja Batista Central de Taguatinga (IBCT), com controle de participantes, ponto de venda (PDV), check-in por QR Code e análise de dados.
 
-## Trailer e Demonstração
+> Este é o repositório público de distribuição do aplicativo. O APK mais recente fica na aba **Releases**. O código-fonte do aplicativo não está neste repositório.
 
-<!-- Adicione o link para o vídeo do trailer ou demonstração aqui -->
-[Assista ao Trailer do Projeto](link-para-o-video)
+## Recursos
 
-## Capturas de Tela
+### Gestão de eventos
 
-<p align="center">
-  <img src="assets/screenshots/dashboard.png" width="30%" alt="Dashboard" />
-  <img src="assets/screenshots/editor.png" width="30%" alt="Editor de Participantes" />
-  <img src="assets/screenshots/store.png" width="30%" alt="Loja PDV" />
-</p>
+- Criação, edição e arquivamento de eventos
+- Dashboard administrativo com busca e filtros
+- Painel web para gestão de eventos, vendas e métricas
+- Editor de eventos web e suporte a instalação como PWA
 
-## Funcionalidades
+### Participantes
 
-### Gestão de Eventos
-- Criação e edição de eventos.
-- Arquivamento de eventos passados.
-- Dashboard administrativo com busca e filtros.
+- Importação em massa por planilha CSV, arquivo CSV/Excel e Google Forms
+- Editor de dados em grade
+- Exportação de dados
+- Geração de QR Codes para check-in
 
-### Controle de Participantes
-- Importação de participantes via arquivo (CSV/Excel) e Google Forms.
-- Editor avançado de dados em grade.
-- Exportação de dados e geração de QR Codes para check-in.
+### Loja e ponto de venda
 
-### Loja e Ponto de Venda (PDV)
-- Gestão de produtos e estoque por evento.
-- Processamento de vendas e histórico de transações.
-- Scanner de QR Code para identificação rápida de participantes durante a compra.
+- Gestão de produtos e estoque por evento
+- Processamento de vendas e histórico de transações
+- Leitura de QR Code para identificar participantes durante a compra
 
-### Monitoramento e Feedback
-- Coleta de feedbacks e pesquisas de satisfação.
-- Analytics detalhado do evento.
-- Monitoramento de erros via Firebase Crashlytics.
+### Monitoramento e feedback
+
+- Coleta de feedbacks e pesquisas de satisfação
+- Gráficos e relatórios de desempenho dos eventos
+- Monitoramento de erros com Firebase Crashlytics
+- Atualização do aplicativo com progresso em tempo real e opção de download manual
+
+## Tecnologias
+
+- **Flutter** — aplicativo
+- **Flutter Riverpod** — gerenciamento de estado
+- **GoRouter** — roteamento declarativo
+- **Firebase Auth e Firestore** — autenticação e banco de dados
+- **Firebase Crashlytics** — monitoramento de erros
+- **Google Fonts (Outfit)** — tipografia
 
 ## Arquitetura
 
-O projeto segue os princípios da **Clean Architecture**, dividindo-se em camadas para garantir manutenibilidade e testabilidade:
+O aplicativo segue **Clean Architecture**, em três camadas:
 
-- **Domain**: Contém as entidades de negócio, interfaces de repositórios e casos de uso (Use Cases).
-- **Data**: Implementações de repositórios, tratamento de fontes de dados externas (Firebase/Firestore) e DTOs.
-- **Presentation**: Interface do usuário (Widgets) e gerenciamento de estado utilizando **Riverpod**.
+- **Domain** — entidades de negócio, interfaces de repositórios e casos de uso
+- **Data** — implementações de repositórios, fontes de dados externas e DTOs
+- **Presentation** — interface do usuário e gerenciamento de estado com Riverpod
 
-O roteamento é gerenciado pelo **GoRouter**, proporcionando uma navegação declarativa e robusta.
+## Estrutura deste repositório
 
-## Stack Tecnológica
+```text
+.
+├── CHANGELOG.md      # Histórico de versões
+├── DISTRIBUTION.md   # Nota de distribuição pública
+└── README.md         # Este documento
+```
 
-- **Framework**: Flutter
-- **Gerenciamento de Estado**: Flutter Riverpod
-- **Banco de Dados e Autenticação**: Firebase (Auth, Firestore)
-- **Roteamento**: GoRouter
-- **Estilização**: Google Fonts (Outfit)
-- **Monitoramento**: Firebase Crashlytics
+## Status
 
-## Como Iniciar
-
-### Pré-requisitos
-- Flutter SDK (versão estável mais recente)
-- Configuração do Firebase (Firebase Core SDK)
-
-### Instalação
-1. Clone o repositório:
-   ```bash
-   git clone [url-do-repositorio]
-   ```
-2. Instale as dependências:
-   ```bash
-   flutter pub get
-   ```
-3. Execute o aplicativo:
-   ```bash
-   flutter run
-   ```
-
-## Desenvolvimento e Testes
-
-O projeto conta com um sistema de testes estruturado seguindo os mesmos padrões de arquitetura. Para mais detalhes, consulte o [README de Testes](test/README.md).
-
+Versão mais recente registrada no [histórico de versões](CHANGELOG.md): **v1.0.20+21**, de 18/07/2026.
